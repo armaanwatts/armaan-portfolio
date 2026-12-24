@@ -10,7 +10,7 @@ document.title=profile.name+' — Portfolio';text('#portrait-name',profile.name.
 $('#name').innerHTML=esc(profile.name.toUpperCase())+'<span>.</span>';
 $('#headline').innerHTML=esc(profile.headline).replace(/\.\s+/g,'.<br>');
 $('#cv-link').href=url(profile.cv)||'/assets/cv.pdf';
-$('#portrait').src=url(profile.portrait)||'/assets/pose-1.webp';
+const portraitEl=$('#portrait');portraitEl.onerror=()=>{portraitEl.onerror=null;portraitEl.src='/assets/pose-1.webp'};portraitEl.src=url(profile.portrait)||'/assets/pose-3.webp';
 let poses=(profile.poses||[]).filter(url);if(url(profile.portrait)&&!poses.includes(profile.portrait))poses.unshift(profile.portrait);
 let pose=0;function changePose(){if(poses.length<2)return;pose=(pose+1)%poses.length;const image=$('#portrait');image.src=poses[pose];image.style.animation='none';requestAnimationFrame(()=>image.style.animation='portraitin .35s ease');}
 $('#pose-toggle').addEventListener('click',changePose);
@@ -33,7 +33,7 @@ case 'about':
 a='<div class="about-layout"><div><h3 class="about-title">'+esc(items[0]?.title||'Curious by nature. Ambitious by choice.')+'</h3>'+(profile.aboutPortrait?'<div class="about-personal">'+image(profile.aboutPortrait,profile.name)+'<span class="handwritten">A little more human.</span></div>':'')+'</div><div class="about-description">'+items.map((it,i)=>(i?'<h3>'+esc(it.title)+'</h3>':'')+'<p>'+esc(it.description)+'</p>').join('')+'</div></div>';
 return body(s,a);
 case 'timeline':
-return body(s,'<ol class="journey-track">'+items.map(it=>'<li class="journey-stop"><div class="journey-date">'+esc(it.subtitle)+'</div><div class="journey-copy"><h3>'+esc(it.title)+'</h3><p>'+esc(it.description)+'</p></div></li>').join('')+'</ol>','From my first lines of code to the projects I’m building today.');
+return body(s,'<div class="journey-controls"><span>Latest to earliest</span><div><button type="button" data-journey-step="-1" aria-label="Show more recent milestones">Latest milestones</button><button type="button" data-journey-step="1" aria-label="Show earlier milestones">Earlier milestones</button></div></div><ol class="journey-track" aria-label="Timeline from latest to earliest">'+items.map(it=>'<li class="journey-stop"><div class="journey-date">'+esc(it.subtitle)+'</div><div class="journey-copy"><h3>'+esc(it.title)+'</h3><p>'+esc(it.description)+'</p></div></li>').join('')+'</ol>','From my first lines of code to the projects I’m building today.');
 case 'projects':
 a='<div class="filterbar" aria-label="Filter projects">'+['all','featured',...new Set(items.map(p=>p.category).filter(Boolean))].map((f,i)=>'<button class="filter'+(!i?' active':'')+'" data-filter="'+esc(f)+'" aria-pressed="'+(!i)+'">'+esc(f==='all'?'All projects':f==='featured'?'Featured':f)+'</button>').join('')+'</div><div class="projects-grid" id="project-cards">'+projectCards()+'</div>';
 return body(s,a,'Selected work in software, AI and campus technology.');
@@ -68,6 +68,6 @@ $('#sections').innerHTML=data.sections.map(section).join('');
 const visible=new Set(data.sections.map(s=>s.id));
 document.querySelectorAll('.nav a[href^="#"]').forEach(a=>{if(a.hash!=='#top'&&!visible.has(a.hash.slice(1)))a.hidden=true});
 if(!visible.has('projects'))document.querySelector('.hero-actions a[href="#projects"]').hidden=true;
-$('#sections').addEventListener('click',e=>{const b=e.target.closest('[data-filter]');if(b){document.querySelectorAll('[data-filter]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b)});$('#project-cards').innerHTML=projectCards(b.dataset.filter);return}const item=e.target.closest('[data-kind]');if(item)openDetail(list(item.dataset.kind)[Number(item.dataset.index)],item.dataset.kind)});
+$('#sections').addEventListener('click',e=>{const timelineStep=e.target.closest('[data-journey-step]');if(timelineStep){const track=$('.journey-track');const card=track?.querySelector('.journey-stop');if(track)track.scrollBy({left:Number(timelineStep.dataset.journeyStep)*(card?.getBoundingClientRect().width||track.clientWidth*.75),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}const b=e.target.closest('[data-filter]');if(b){document.querySelectorAll('[data-filter]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b)});$('#project-cards').innerHTML=projectCards(b.dataset.filter);return}const item=e.target.closest('[data-kind]');if(item)openDetail(list(item.dataset.kind)[Number(item.dataset.index)],item.dataset.kind)});
 if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('seen');observer.unobserve(entry.target)}}),{threshold:.04});document.querySelectorAll('.section .page').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('reveal');observer.observe(el)}})}
 fetch('/api/admin/status').then(r=>r.ok?r.json():{}).then(result=>{$('#admin-link').hidden=!(result.canEdit||result.canClaim)}).catch(()=>{});

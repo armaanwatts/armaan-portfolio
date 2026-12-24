@@ -14,14 +14,13 @@
     "linkedin": "https://www.linkedin.com/in/armaanwatts/",
     "instagram": "",
     "cv": "/assets/cv.pdf?v=20261224",
-    "portrait": "/assets/pose-4.png",
+    "portrait": "/assets/pose-3.webp",
     "poses": [
-      "/assets/pose-4.png",
-      "/assets/pose-1.webp",
-      "/assets/pose-3.webp"
+      "/assets/pose-3.webp",
+      "/assets/pose-1.webp"
     ],
     "aboutPortrait": "/assets/portrait.webp",
-    "bandPortrait": "/assets/pose-4.png",
+    "bandPortrait": "/assets/pose-3.webp",
     "fact1": "3×",
     "fact1Label": "Robotics gold medals",
     "fact2": "90/90",

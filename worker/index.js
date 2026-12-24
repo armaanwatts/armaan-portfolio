@@ -8,6 +8,20 @@ const categories=['about','timeline','projects','education','skills','leadership
 function eqOrigin(req){return req.headers.get('origin')===new URL(req.url).origin}
 // Apply the content corrections to existing saved portfolios without replacing unrelated edits.
 function upgradeContent(content){
+  if(Number(content.contentRevision||0)<16){
+    const profile=content.profile;
+    if(profile){
+      if(profile.portrait==='/assets/pose-4.png')profile.portrait='/assets/pose-3.webp';
+      if(Array.isArray(profile.poses))profile.poses=profile.poses.filter(src=>src!=='/assets/pose-4.png');
+      if(profile.bandPortrait==='/assets/pose-4.png')profile.bandPortrait='/assets/pose-3.webp';
+    }
+    if(Array.isArray(content.projects)){
+      for(const project of content.projects){
+        const original=DEFAULT_CONTENT.projects.find(item=>item.title===project.title);
+        if(!project.image&&original?.image)project.image=original.image;
+      }
+    }
+  }
   if(content.profile && content.profile.skillsArtwork===undefined)content.profile.skillsArtwork=DEFAULT_CONTENT.profile.skillsArtwork;
   // Add new editable sections to earlier saved content, preserving custom order and visibility.
   if(content.profile){
@@ -37,7 +51,7 @@ function upgradeContent(content){
       if(content.profile.bandPortrait==='/assets/pose-2.webp')content.profile.bandPortrait=DEFAULT_CONTENT.profile.bandPortrait;
     }
     if(Number(content.contentRevision)<15){content.timeline=structuredClone(DEFAULT_CONTENT.timeline);if(Array.isArray(content.quests))for(const q of content.quests)if(q.title==='The Masala Media'){q.subtitle='Wrapped up March 2026 · Five clients';q.description='A media and marketing project that worked with five clients. I wrapped it up in March 2026 to focus on my Grade 12 exams.';}}
-    content.contentRevision=15;return content;
+    content.contentRevision=16;return content;
   }
   if(Array.isArray(content.quests)){
     content.quests=content.quests.filter(q=>q.title.trim().toLowerCase()!=='dtr labs');
@@ -54,7 +68,7 @@ function upgradeContent(content){
     for(const k of ['portrait','aboutPortrait','bandPortrait'])if(p[k]==='/assets/pose-4.webp')p[k]='/assets/pose-1.webp';
     if(p.cv==='/assets/cv.pdf')p.cv='/assets/cv.pdf?v=20261224';
   }
-  content.contentRevision=15;
+  content.contentRevision=16;
   return content;
 }
 async function readContent(env){let row=await env.DB.prepare('SELECT content FROM portfolio WHERE id = 1').first();return row?upgradeContent(JSON.parse(row.content)):structuredClone(DEFAULT_CONTENT)}

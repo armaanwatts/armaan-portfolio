@@ -17,3 +17,6 @@ The initial résumé and project facts come from Armaan's previous portfolio. Th
 The initial project visuals are typographic covers. Upload actual screenshots in the editor when available. Hero artwork uses previously created stylised portraits; the About image is from the previous portfolio.
 
 Font license texts are in assets/.
+
+## Vercel deployment
+Run `npm run build:vercel`; Vercel uses the generated `public/` directory. This static export renders the portfolio from `web/default.json` and copies its assets. The owner editor and media uploads continue to use the hosted Site's database and storage bindings.

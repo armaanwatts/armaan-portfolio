@@ -1,0 +1,751 @@
+{
+  "mode": "professional",
+  "profile": {
+    "name": "Armaan Watts",
+    "role": "Computer Science with AI • builder • student leader",
+    "headline": "A little ambition. A lot of curiosity. Zero intentions of being ordinary.",
+    "intro": "I'm Armaan, a Computer Science with AI student at the University of York Mumbai. I build software for campus life, explore applied AI and robotics, and bring people together to create interesting things.",
+    "location": "Mumbai, India",
+    "education": "University of York Mumbai",
+    "study": "BSc (Hons) Computer Science with Artificial Intelligence",
+    "availability": "Let’s build something worth talking about.",
+    "email": "armaan.watts2007@gmail.com",
+    "github": "https://github.com/armaanwatts",
+    "linkedin": "https://www.linkedin.com/in/armaanwatts/",
+    "instagram": "",
+    "cv": "/assets/cv.pdf?v=20261224",
+    "portrait": "/assets/pose-4.png",
+    "poses": [
+      "/assets/pose-4.png",
+      "/assets/pose-1.webp",
+      "/assets/pose-3.webp"
+    ],
+    "aboutPortrait": "/assets/portrait.webp",
+    "bandPortrait": "/assets/pose-4.png",
+    "fact1": "3×",
+    "fact1Label": "Robotics gold medals",
+    "fact2": "90/90",
+    "fact2Label": "PTE score",
+    "fact3": "6th",
+    "fact3Label": "Grade I started coding",
+    "skillsArtwork": "/assets/skills-artwork.webp",
+    "opportunityTypes": "Summer schools • Internships • Collaborations"
+  },
+  "sections": [
+    {
+      "id": "about",
+      "label": "Hello, human.",
+      "visible": true,
+      "modes": [
+        "academic",
+        "professional",
+        "founder"
+      ]
+    },
+    {
+      "id": "timeline",
+      "label": "My Timeline",
+      "visible": true,
+      "modes": [
+        "academic",
+        "professional",
+        "founder"
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "The Build Log",
+      "visible": true,
+      "modes": [
+        "academic",
+        "professional",
+        "founder"
+      ]
+    },
+    {
+      "id": "education",
+      "label": "The Academic Arc",
+      "visible": true,
+      "modes": [
+        "academic",
+        "professional"
+      ]
+    },
+    {
+      "id": "skills",
+      "label": "The Toolkit",
+      "visible": true,
+      "modes": [
+        "academic",
+        "professional",
+        "founder"
+      ]
+    },
+    {
+      "id": "leadership",
+      "label": "Beyond the Classroom",
+      "visible": true,
+      "modes": [
+        "academic",
+        "professional",
+        "founder"
+      ]
+    },
+    {
+      "id": "achievements",
+      "label": "Awards & Recognition",
+      "visible": true,
+      "modes": [
+        "academic",
+        "professional",
+        "founder"
+      ]
+    },
+    {
+      "id": "gallery",
+      "label": "Gallery",
+      "visible": true,
+      "modes": [
+        "academic",
+        "professional",
+        "founder"
+      ]
+    },
+    {
+      "id": "quests",
+      "label": "Side Quests",
+      "visible": true,
+      "modes": [
+        "professional",
+        "founder"
+      ]
+    },
+    {
+      "id": "studio",
+      "label": "The Studio",
+      "visible": true,
+      "modes": [
+        "professional",
+        "founder"
+      ]
+    },
+    {
+      "id": "journal",
+      "label": "Inside My Head",
+      "visible": true,
+      "modes": [
+        "academic",
+        "professional",
+        "founder"
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "Say Hello",
+      "visible": true,
+      "modes": [
+        "academic",
+        "professional",
+        "founder"
+      ]
+    }
+  ],
+  "about": [
+    {
+      "title": "Curious by nature. Ambitious by choice.",
+      "description": "My journey into technology started with coding in sixth grade, moved through Arduino and competitive robotics, and grew into an interest in artificial intelligence and software. At York Mumbai, I put that curiosity to work by building tools for campus life and collaborating on projects addressing real-world problems.",
+      "visible": true
+    },
+    {
+      "title": "Beyond the screen",
+      "description": "I enjoy public speaking, creating content, playing badminton and following cars. I love discussing new ideas and discovering what can be built with them.",
+      "visible": true
+    }
+  ],
+  "projects": [
+    {
+      "title": "Student Council Election Portal",
+      "category": "Campus software",
+      "description": "Co-built the voting platform used in York Mumbai’s founding student council elections.",
+      "detail": "With Shantanu Mohape, I built a verified university-email sign-in flow, a step-by-step ballot with review, and an administration interface for election officials to monitor turnout. 107 of 127 students voted using the platform.",
+      "stack": "Web development, UI prototyping",
+      "url": "",
+      "status": "Used at York Mumbai",
+      "image": "/assets/image(20261224-145416).png",
+      "visible": true,
+      "featured": true,
+      "demoUrl": "https://stucouncilelec.netlify.app"
+    },
+    {
+      "title": "AttendEase",
+      "category": "Campus software",
+      "description": "A teacher-led attendance platform with QR check-ins, manual corrections and student reporting.",
+      "detail": "Developing a workflow for teachers to manage enrolment, batches and lessons, generate QR check-ins in class, make manual corrections, and review attendance by student and subject. Built as an early university pilot.",
+      "stack": "Python, Flask, PostgreSQL",
+      "url": "",
+      "status": "In development",
+      "image": "/assets/image(20261224-145706).png",
+      "visible": true,
+      "featured": true,
+      "demoUrl": "https://attendease-v2-free.onrender.com",
+      "repoUrl": "https://github.com/armaanwatts/attendease",
+      "repoPrivate": true
+    },
+    {
+      "title": "JalDrishti",
+      "category": "AI & climate technology",
+      "description": "A groundwater decision-support research prototype using mapped monitoring wells and multilingual explanations.",
+      "detail": "The original prototype mapped 97 monitoring wells in Yavatmal using Central Ground Water Board data and experimented with a local language model. The updated prototype includes a React dashboard, FastAPI backend and historical observations. Historical data is presented as research evidence, with current warnings disabled pending validation.",
+      "stack": "React, FastAPI, CGWB data, LLM experiments",
+      "status": "Research prototype",
+      "image": "",
+      "visible": true,
+      "featured": true,
+      "repoUrl": "https://github.com/armaanwatts/jaldrishti",
+      "repoPrivate": false,
+      "url": ""
+    },
+    {
+      "title": "AquaSight",
+      "category": "AI & climate technology",
+      "description": "A Mumbai-focused hackathon prototype exploring historical flood-event research and citizen information.",
+      "detail": "With Team Yorkers, explored a citizen-first interface, a historical rainfall model and a guided fictional incident-response simulation. The stage-two prototype makes data availability explicit and distinguishes historical research from current local conditions. Designed for controlled demonstrations.",
+      "stack": "Python, historical rainfall data, web development",
+      "url": "",
+      "status": "Hackathon prototype",
+      "image": "",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "title": "Innovation Circuit",
+      "category": "Campus software",
+      "description": "A platform for student societies to manage events, registrations and administration.",
+      "detail": "Developed a public-facing site and administration workflow for student society operations. Organisers can manage event registration, role-based administration, QR check-in and attendance. The platform supported the DomAiyn Labs founders session.",
+      "stack": "Web development, admin workflows",
+      "url": "https://innovation-circuit.onrender.com",
+      "status": "Student society platform",
+      "image": "/assets/image(20261224-145504).png",
+      "visible": true,
+      "featured": true,
+      "demoUrl": "https://innovation-circuit.onrender.com",
+      "repoUrl": "https://github.com/armaanwatts/innovation-circuit",
+      "repoPrivate": true
+    },
+    {
+      "title": "StrayAid",
+      "category": "Social impact",
+      "description": "A prototype for reporting stray-animal emergencies and coordinating local rescuers in Powai.",
+      "detail": "Co-designed with Shantanu Mohape. The prototype brings together photo and location reports, nearby rescuer alerts, urgent-case handoffs and a status timeline. We also considered privacy-aware location access.",
+      "stack": "UI prototyping, web development",
+      "url": "",
+      "status": "Prototype",
+      "image": "/assets/image(20261224-144727).png",
+      "visible": true,
+      "featured": false
+    },
+    {
+      "title": "Reel Creato",
+      "category": "AI & creative technology",
+      "description": "An experimental local script-to-video workflow for automated short-form content creation.",
+      "detail": "Exploring automated narration, frame-timed scene planning, caption alignment, reusable media assets and intelligent editing workflows. Based on a personalised edition of Reela Engine, used with the original author’s permission.",
+      "stack": "Python, FFmpeg, faster-whisper, AI-assisted development",
+      "url": "",
+      "status": "In development",
+      "image": "/assets/image(20261224-150014).png",
+      "visible": true,
+      "featured": true
+    },
+    {
+      "title": "Python desktop tools",
+      "category": "Earlier builds",
+      "description": "A collection of desktop utilities including invoicing, task management and file organisation.",
+      "detail": "Created a Tkinter invoice maker with GST, discounts, PDF export and JSON storage; a task manager with persistent state; a file organiser; a calculator; and smaller utilities.",
+      "stack": "Python, Tkinter, ReportLab, JSON",
+      "status": "Project collection",
+      "image": "",
+      "visible": true,
+      "featured": false,
+      "repoUrl": "https://github.com/armaanwatts/python-projects",
+      "repoPrivate": false,
+      "url": ""
+    },
+    {
+      "title": "Arduino & robotics",
+      "category": "Earlier builds",
+      "description": "Hands-on experiments with obstacle-avoiding robots, Bluetooth cars and sensor automation.",
+      "detail": "Built small embedded and sensor projects including obstacle avoidance, Bluetooth control, plant monitoring, automatic lighting, water-level and temperature measurement, and alarms.",
+      "stack": "Arduino, C/C++, sensors, embedded systems",
+      "status": "Project collection",
+      "image": "",
+      "visible": true,
+      "featured": false,
+      "repoUrl": "https://github.com/armaanwatts/arduino-projects",
+      "repoPrivate": false,
+      "url": ""
+    }
+  ],
+  "education": [
+    {
+      "title": "University of York Mumbai",
+      "subtitle": "BSc (Hons) Computer Science with Artificial Intelligence · 2026–present",
+      "description": "Exploring computer science, artificial intelligence and their applications through university study and independent projects.",
+      "visible": true
+    },
+    {
+      "title": "School education",
+      "subtitle": "Naveen Model International School · Class 12, 2026",
+      "description": "Class 12: 89%. Class 11: 93%. Class 10 (CBSE), Career Point Gurukul, Mohali: 94%.",
+      "visible": true
+    },
+    {
+      "title": "USHER — The School of Robotics",
+      "subtitle": "Hands-on training · 2025",
+      "description": "Practical training in programming, robotics and automation.",
+      "visible": true
+    },
+    {
+      "title": "Areas of interest",
+      "subtitle": "Research & independent learning",
+      "description": "Applied AI, AI-assisted software development, robotics, product engineering and human-centred technology.",
+      "visible": true
+    }
+  ],
+  "skills": [
+    {
+      "title": "Python",
+      "category": "Programming",
+      "description": "Py",
+      "visible": true
+    },
+    {
+      "title": "JavaScript",
+      "category": "Programming",
+      "description": "JS",
+      "visible": true
+    },
+    {
+      "title": "Django",
+      "category": "Programming",
+      "description": "Dj",
+      "visible": true
+    },
+    {
+      "title": "NumPy",
+      "category": "Programming",
+      "description": "Np",
+      "visible": true
+    },
+    {
+      "title": "Pandas",
+      "category": "Programming",
+      "description": "Pd",
+      "visible": true
+    },
+    {
+      "title": "Vibe Coding",
+      "category": "AI & development",
+      "description": "VC",
+      "visible": true
+    },
+    {
+      "title": "ChatGPT Codex",
+      "category": "AI & development",
+      "description": "Cx",
+      "visible": true
+    },
+    {
+      "title": "AI-assisted development",
+      "category": "AI & development",
+      "description": "AI",
+      "visible": true
+    },
+    {
+      "title": "Prompt engineering",
+      "category": "AI & development",
+      "description": "PE",
+      "visible": true
+    },
+    {
+      "title": "Git",
+      "category": "Tools & technology",
+      "description": "Gt",
+      "visible": true
+    },
+    {
+      "title": "GitHub",
+      "category": "Tools & technology",
+      "description": "GH",
+      "visible": true
+    },
+    {
+      "title": "Robotics",
+      "category": "Tools & technology",
+      "description": "Rb",
+      "visible": true
+    },
+    {
+      "title": "Public speaking",
+      "category": "Communication & leadership",
+      "description": "PS",
+      "visible": true
+    },
+    {
+      "title": "Entrepreneurship",
+      "category": "Communication & leadership",
+      "description": "En",
+      "visible": true
+    },
+    {
+      "title": "Leadership",
+      "category": "Communication & leadership",
+      "description": "Ld",
+      "visible": true
+    },
+    {
+      "title": "Content creation",
+      "category": "Communication & leadership",
+      "description": "Cc",
+      "visible": true
+    },
+    {
+      "title": "Marketing",
+      "category": "Communication & leadership",
+      "description": "Mk",
+      "visible": true
+    },
+    {
+      "title": "C",
+      "category": "Programming",
+      "description": "C",
+      "visible": true
+    },
+    {
+      "title": "C++",
+      "category": "Programming",
+      "description": "C++",
+      "visible": true
+    },
+    {
+      "title": "HTML/CSS",
+      "category": "Programming",
+      "description": "<>",
+      "visible": true
+    },
+    {
+      "title": "Tkinter",
+      "category": "Programming",
+      "description": "Tk",
+      "visible": true
+    },
+    {
+      "title": "Arduino",
+      "category": "Tools & technology",
+      "description": "Ar",
+      "visible": true
+    },
+    {
+      "title": "Embedded systems",
+      "category": "Tools & technology",
+      "description": "ES",
+      "visible": true
+    },
+    {
+      "title": "UI prototyping",
+      "category": "Tools & technology",
+      "description": "UI",
+      "visible": true
+    }
+  ],
+  "leadership": [
+    {
+      "title": "Innovation Circuit",
+      "subtitle": "Founder & President",
+      "description": "Founded and lead the cross-disciplinary student technology society at York Mumbai, connecting AI, robotics, cybersecurity, software, business and creative disciplines. Coordinate student projects, events and faculty engagement.",
+      "visible": true
+    },
+    {
+      "title": "Entrepreneurship Society",
+      "subtitle": "Build Head",
+      "description": "Contributing to the university entrepreneurship community through building and collaboration.",
+      "visible": true
+    },
+    {
+      "title": "Student Council Elections",
+      "subtitle": "Election Commissioner",
+      "description": "Co-organised the founding student council elections at York Mumbai and co-built the voting platform used by 107 of 127 students.",
+      "visible": true
+    }
+  ],
+  "achievements": [
+    {
+      "title": "3×",
+      "subtitle": "Robotics gold medals",
+      "description": "STEM.org accredited robotics competitions",
+      "visible": true,
+      "image": "",
+      "category": "Awards & recognition"
+    },
+    {
+      "title": "90/90",
+      "subtitle": "PTE score",
+      "description": "Pearson Test of English",
+      "visible": true,
+      "image": "",
+      "category": "Credentials"
+    },
+    {
+      "title": "Presenter",
+      "subtitle": "Most Confident Presenter",
+      "description": "FLARE entrepreneurship challenge · Honestfill",
+      "visible": true,
+      "image": "",
+      "category": "Awards & recognition"
+    },
+    {
+      "title": "2nd",
+      "subtitle": "Open Forge 2026",
+      "description": "Runner-up · JNEC, Chhatrapati Sambhajinagar",
+      "image": "",
+      "visible": true,
+      "category": "Awards & recognition"
+    },
+    {
+      "title": "Semi-finalist",
+      "subtitle": "Eureka Junior 2025",
+      "description": "IIT Bombay E-Cell",
+      "image": "",
+      "visible": true,
+      "category": "Awards & recognition"
+    },
+    {
+      "title": "ICIP",
+      "subtitle": "Critical Infrastructure Protection",
+      "description": "OPSWAT certification",
+      "image": "",
+      "visible": true,
+      "category": "Credentials"
+    },
+    {
+      "title": "IBM",
+      "subtitle": "Computer Programming (Meet the Professionals)",
+      "description": "IBM SkillsBuild and Khan Academy",
+      "image": "",
+      "visible": true,
+      "category": "Credentials"
+    },
+    {
+      "title": "C / C++",
+      "subtitle": "Programming certifications",
+      "description": "C and C++ programming",
+      "image": "",
+      "visible": true,
+      "category": "Credentials"
+    }
+  ],
+  "quests": [
+    {
+      "title": "BlueLizard",
+      "subtitle": "Founder & CEO",
+      "description": "Exploring visual backend building and the development of understandable software systems.",
+      "url": "https://www.bluelizard.sbs",
+      "visible": true
+    },
+    {
+      "title": "Sindra Technologies",
+      "subtitle": "Former COO & CDO · Ended 30 Nov 2026",
+      "description": "Held leadership responsibilities in technology, operations and design.",
+      "url": "",
+      "visible": true
+    },
+    {
+      "title": "The Masala Media",
+      "subtitle": "Wrapped up March 2026 · Five clients",
+      "description": "A media and marketing project that worked with five clients. I wrapped it up in March 2026 to focus on my Grade 12 exams.",
+      "url": "",
+      "visible": true
+    },
+    {
+      "title": "Honestfill",
+      "subtitle": "FLARE entrepreneurship project",
+      "description": "A venture concept presented at the FLARE entrepreneurship challenge.",
+      "url": "",
+      "visible": true
+    },
+    {
+      "title": "EduDwaar",
+      "subtitle": "Early venture",
+      "description": "An early idea for educational content and learning on YouTube.",
+      "url": "",
+      "visible": true
+    }
+  ],
+  "studio": [],
+  "journal": [
+    {
+      "title": "From robots to AI",
+      "category": "Personal note",
+      "description": "My interest in technology began with coding and robotics, and has grown into an exploration of artificial intelligence and software development.",
+      "detail": "I started coding in sixth grade. Robotics gave me a chance to explore technology practically, and competing helped me develop confidence in technical problem-solving. At university, I'm exploring artificial intelligence, connecting what I learn in class with things I build independently. This portfolio is a way to keep track of those experiments and share the work as it develops.",
+      "visible": true,
+      "image": ""
+    }
+  ],
+  "contentRevision": 15,
+  "timeline": [
+    {
+      "title": "Advertainment · 3rd prize",
+      "subtitle": "19 November 2026 · Illenum, ATLAS SkillTech University",
+      "description": "Won third prize in the Advertainment event’s Business Segment.",
+      "visible": true
+    },
+    {
+      "title": "Open Forge runner-up",
+      "subtitle": "16–17 October 2026 · JNEC, Chhatrapati Sambhajinagar",
+      "description": "Placed second at Open Forge.",
+      "visible": true
+    },
+    {
+      "title": "Innovation Circuit",
+      "subtitle": "October 2026 · Founded at York Mumbai",
+      "description": "Founded York Mumbai’s student technology society to connect students interested in technology and innovation.",
+      "visible": true
+    },
+    {
+      "title": "Student council election platform",
+      "subtitle": "September 2026 · University of York Mumbai",
+      "description": "Co-built the voting platform for the founding student council elections, used by 107 of 127 students.",
+      "visible": true
+    },
+    {
+      "title": "Started at University of York Mumbai",
+      "subtitle": "31 August 2026 · BSc (Hons) Computer Science with AI",
+      "description": "Started university and began building projects with the York Mumbai community.",
+      "visible": true
+    },
+    {
+      "title": "Class 12 results",
+      "subtitle": "13 May 2026",
+      "description": "Scored 89%.",
+      "visible": true
+    },
+    {
+      "title": "Completed Python & Django",
+      "subtitle": "17 April 2026",
+      "description": "Completed learning Python and Django.",
+      "visible": true
+    },
+    {
+      "title": "Wrapped up The Masala Media",
+      "subtitle": "March 2026 · Before Grade 12 exams",
+      "description": "The media project had worked with five clients. We dissolved it as I focused on my Grade 12 exams.",
+      "visible": true
+    },
+    {
+      "title": "Eureka Junior semi-finalist",
+      "subtitle": "2025 · IIT Bombay E-Cell",
+      "description": "Reached the semi-final stage of the Eureka Junior entrepreneurship competition.",
+      "visible": true
+    },
+    {
+      "title": "Completed intermediate robotics",
+      "subtitle": "29 September 2025",
+      "description": "Completed the intermediate level with the highest grades possible.",
+      "visible": true
+    },
+    {
+      "title": "Hosted FLARE 2k25",
+      "subtitle": "31 August 2025",
+      "description": "Hosted the FLARE 2k25 entrepreneurship event.",
+      "visible": true
+    },
+    {
+      "title": "Most Confident Presenter · FLARE",
+      "subtitle": "31 August 2025",
+      "description": "Pitched alongside a friend and received the Most Confident Presenter Award.",
+      "visible": true
+    },
+    {
+      "title": "Made a smart LED-controlled system",
+      "subtitle": "1 May 2025",
+      "description": "Built a practical LED control project.",
+      "visible": true
+    },
+    {
+      "title": "Started working with different sensors",
+      "subtitle": "16 March 2025",
+      "description": "Began experimenting with sensors in robotics projects.",
+      "visible": true
+    },
+    {
+      "title": "Stepped up in robotics",
+      "subtitle": "10 March 2025",
+      "description": "Moved from block-based activities and circuits into practical projects, earning 100%.",
+      "visible": true
+    },
+    {
+      "title": "Built a quiz app",
+      "subtitle": "12 February 2025",
+      "description": "Started with block-based coding and learned JavaScript through a CODE.org-certified institute.",
+      "visible": true
+    },
+    {
+      "title": "Built my first app",
+      "subtitle": "31 January 2025",
+      "description": "Created my first app as I started building with code.",
+      "visible": true
+    },
+    {
+      "title": "Completed C++",
+      "subtitle": "16 January 2025",
+      "description": "Completed C++ after beginning the course in October 2024.",
+      "visible": true
+    },
+    {
+      "title": "Got to Robotics and AI",
+      "subtitle": "8 January 2025",
+      "description": "Started exploring robotics and artificial intelligence.",
+      "visible": true
+    },
+    {
+      "title": "Started learning C++",
+      "subtitle": "9 October 2024",
+      "description": "Started learning C++.",
+      "visible": true
+    },
+    {
+      "title": "Completed Class 10",
+      "subtitle": "25 March 2024 · Career Point Gurukul, Mohali",
+      "description": "Scored 94%.",
+      "visible": true
+    },
+    {
+      "title": "Completed C",
+      "subtitle": "6 July 2021",
+      "description": "Completed my first programming language milestone.",
+      "visible": true
+    },
+    {
+      "title": "Got into coding",
+      "subtitle": "4 May 2021 · Grade 8",
+      "description": "Started exploring C and discovered how much I enjoyed making technology work.",
+      "visible": true
+    }
+  ],
+  "gallery": [
+    {
+      "title": "The person behind the projects",
+      "category": "Personal photograph",
+      "description": "A portrait of me.",
+      "image": "/assets/gallery-headshot.webp",
+      "visible": true
+    },
+    {
+      "title": "Builder’s Toolkit",
+      "category": "AI-assisted editorial artwork",
+      "description": "A creative visual exploring my technical toolkit and personal brand.",
+      "image": "/assets/skills-artwork.webp",
+      "visible": true
+    }
+  ]
+}

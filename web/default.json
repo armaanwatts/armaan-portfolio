@@ -224,7 +224,7 @@
       "stack": "Web development, admin workflows",
       "url": "https://innovation-circuit.onrender.com",
       "status": "Student society platform",
-      "image": "/assets/image(20261224-145504).png",
+      "image": "/assets/innovation-circuit-card.webp",
       "visible": true,
       "featured": true,
       "demoUrl": "https://innovation-circuit.onrender.com",
@@ -239,7 +239,7 @@
       "stack": "UI prototyping, web development",
       "url": "",
       "status": "Prototype",
-      "image": "/assets/image(20261224-144727).png",
+      "image": "/assets/strayaid-card.webp",
       "visible": true,
       "featured": false
     },
@@ -251,7 +251,7 @@
       "stack": "Python, FFmpeg, faster-whisper, AI-assisted development",
       "url": "",
       "status": "In development",
-      "image": "/assets/image(20261224-150014).png",
+      "image": "/assets/reel-creato-card.webp",
       "visible": true,
       "featured": true
     },

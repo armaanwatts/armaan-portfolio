@@ -147,3 +147,10 @@
 .journey-track{scrollbar-width:auto;scrollbar-color:var(--red) var(--paper2)}
 @media(max-width:680px){.journey-controls{flex-direction:column;justify-content:center;text-align:center}.journey-controls>div{justify-content:center}.journey-controls button{min-height:44px}.project-art{max-height:250px}}
 @media(max-width:380px){.journey-controls>div{width:100%}.journey-controls button{flex:1 1 130px}}
+
+/* Draw each timeline segment inside its card so the line follows the full scroll rail. */
+.journey-track:before{display:none}
+.journey-stop:after{content:"";position:absolute;z-index:0;top:-30px;left:14px;right:-14px;border-top:2px solid var(--red);pointer-events:none}
+.journey-stop:before{z-index:1}
+.journey-stop:last-child:after{display:none}
+@media(max-width:680px){.journey-stop:after{top:-27px;left:10.5px;right:-10.5px}}

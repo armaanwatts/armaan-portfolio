@@ -14,12 +14,13 @@
     "linkedin": "https://www.linkedin.com/in/armaanwatts/",
     "instagram": "",
     "cv": "/assets/cv.pdf?v=20261224",
-    "portrait": "/assets/professional-founder-portrait.webp",
+    "portrait": "/assets/pose-3.webp",
     "poses": [
-      "/assets/professional-founder-portrait.webp"
+      "/assets/pose-3.webp",
+      "/assets/pose-1.webp"
     ],
-    "aboutPortrait": "/assets/professional-founder-portrait.webp",
-    "bandPortrait": "/assets/professional-founder-portrait.webp",
+    "aboutPortrait": "/assets/portrait.webp",
+    "bandPortrait": "/assets/pose-3.webp",
     "fact1": "3×",
     "fact1Label": "Robotics gold medals",
     "fact2": "90/90",
@@ -731,6 +732,13 @@
     }
   ],
   "gallery": [
+    {
+      "title": "Professional portrait",
+      "category": "Personal photograph",
+      "description": "A professional portrait in a collared shirt and blazer.",
+      "image": "/assets/professional-founder-portrait.webp",
+      "visible": true
+    },
     {
       "title": "The person behind the projects",
       "category": "Personal photograph",
